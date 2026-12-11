@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Discover Cambodia Travel
 Fictional tourism website for secure software development training. Contains intentional SQL injection and reflected XSS. No real customer data, bookings or payments. Run locally or in an access-restricted training environment only; do not expose the vulnerable application publicly.
 
@@ -6,3 +7,6 @@ Fictional tourism website for secure software development training. Contains int
 
 ## SAST
 Import the repository into Snyk Code or authenticate the CLI and run `snyk code test`. Actual findings depend on scanner version and configuration. Do not enter real personal data. See STUDENT-LAB.md for the assessment.
+=======
+# SASTLab
+>>>>>>> fff5fcacf4376ba257e49f3891ecff94a862ccb9
